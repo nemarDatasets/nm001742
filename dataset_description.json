@@ -5,7 +5,7 @@
   "Authors": [
     "Schilling, Achim",
     "Krauss, Patrick",
-    "Kölbl, Nikola"
+    "K\u00f6lbl, Nikola"
   ],
   "GeneratedBy": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "EthicsApprovals": [
-    "The study protocol was approved by the Ethics Committee of the University Hospital Erlangen (No: 22-361-2, PK). (springer_jats:10.1038/s41598-026-41532-0)"
+    "The study protocol was approved by the Ethics Committee of the University Hospital Erlangen (No: 22-361-2, PK)."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.15744486",
