@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/MEG recordings using german audio book",
-  "description": "Simultaneous EEG and MEG recordings from 29 participants listening to a German audiobook. This BIDS derivative release contains ICA artifact-corrected MEG+EEG data sampled at 200 Hz and is a signal-identical conversion of the original Zenodo deposit. It supports research on language processing, prediction and syntax in the brain.",
-  "methods_description": "MEG recordings were acquired with an Elekta system during an audiobook listening task. Independent Component Analysis (MNE-Python) was applied to remove artifacts from the raw MEG+EEG data, and the data were converted to BIDS without altering signal values. Sampling frequency is 200 Hz.",
+  "description": "A BIDS derivative MEG dataset of 29 participants listening to a German audio book. The recordings were converted from a Zenodo source deposit and cleaned of artifacts with ICA in MNE-Python. Each recording contains 248 MEG channels sampled at 200 Hz, and the EEG and stimulus-only channels were omitted.",
+  "methods_description": "Participants listened to a German audio book in a single run (task-audiobook) while MEG was recorded with an Elekta system. Source files already ICA-preprocessed (*_fixed_ICA_prep_raw.fif, 200 Hz) were converted to BIDS with MNE-Python, keeping only the MEG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,19 +35,16 @@
       "term": "MEG"
     },
     {
-      "term": "EEG"
-    },
-    {
-      "term": "audiobook"
+      "term": "audiobook listening"
     },
     {
       "term": "speech perception"
     },
     {
-      "term": "language comprehension"
+      "term": "naturalistic stimuli"
     },
     {
-      "term": "German language"
+      "term": "independent component analysis"
     }
   ],
   "related_identifiers": [
@@ -70,16 +67,6 @@
       "identifier": "https://nemar.org/dataset/nm001742",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/sdata.2018.110",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -98,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "079eab3225413eca927d95929b1d19c2c8345bd9147a84349ce7027a87bf81c1"
+  "source_hash": "cf89d67621ec4f21973aa92ee1d6e9393dee4777f5df28ec5e8b0b27e38357b5"
 }
