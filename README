@@ -1,0 +1,33 @@
+# EEG/MEG recordings using german audio book
+
+## What this dataset is
+
+BIDS (derivative) MEG dataset: EEG/MEG recordings using german audio book. This deposit contains 29 participant(s); 29 MEG recording(s); task(s): audiobook. Source record: https://doi.org/10.5281/zenodo.15744486.
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+Niso, G., Gorgolewski, K. J., Bock, E., Brooks, T. L., Flandin, G., Gramfort, A., Henson, R. N., Jas, M., Litvak, V., Moreau, J., Oostenveld, R., Schoffelen, J., Tadel, F., Wexler, J., Baillet, S. (2018). MEG-BIDS, the brain imaging data structure extended to magnetoencephalography. Scientific Data, 5, 180110.https://doi.org/10.1038/sdata.2018.110
+
+
+## Files not converted (quarantined)
+
+- `*_stimuli_channel_raw.fif`: stimulus-channel-only recordings; these are single-channel audio/trigger recordings not representable as standard BIDS.
+- `*_EEGdata_raw.fif`: raw EEG-only recordings available for a subset of participants; not included to keep the dataset consistent (all converted recordings are ICA-preprocessed MEG+EEG).
+
+## Citation and contact
+
+Schilling, Achim, Krauss, Patrick, Kölbl, Nikola. "EEG/MEG recordings using german audio book". https://doi.org/10.5281/zenodo.15744486. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Converted to BIDS MEG (`DatasetType`: `derivative`) using MNE-Python ICA without altering the underlying signal values. Sidecar sampling frequency: 200.0 Hz.
+
+## Licence and ethics status (2026-12-15)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study protocol was approved by the Ethics Committee of the University Hospital Erlangen (No: 22-361-2, PK). (springer_jats:10.1038/s41598-026-41532-0).
+
+## At a glance
+
+- 29 participant(s); 29 MEG recording(s); task(s): audiobook; device (sidecar): Elekta; sampling 200.0 Hz (conversion is signal-identical; details in Conversion above).
