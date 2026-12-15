@@ -1,5 +1,3 @@
-* annex.backend=MD5E
-* annex.largefiles=(largerthan=100kb) and (not (mimetype=text/*))
 *.html annex.largefiles=nothing
 *.json annex.largefiles=nothing
 *.tsv annex.largefiles=nothing
