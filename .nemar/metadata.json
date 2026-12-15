@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "EEG/MEG recordings using german audio book",
+  "description": "Simultaneous EEG and MEG recordings from 29 participants listening to a German audiobook. This BIDS derivative release contains ICA artifact-corrected MEG+EEG data sampled at 200 Hz and is a signal-identical conversion of the original Zenodo deposit. It supports research on language processing, prediction and syntax in the brain.",
+  "methods_description": "MEG recordings were acquired with an Elekta system during an audiobook listening task. Independent Component Analysis (MNE-Python) was applied to remove artifacts from the raw MEG+EEG data, and the data were converted to BIDS without altering signal values. Sampling frequency is 200 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Schilling, Achim": {
       "orcid": "0000-0001-9543-305X",
@@ -25,6 +30,26 @@
     },
     "Kölbl, Nikola": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "audiobook"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "language comprehension"
+    },
+    {
+      "term": "German language"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15744486",
@@ -34,7 +59,7 @@
     {
       "identifier": "10.1038/s41598-026-41532-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001742",
@@ -57,14 +82,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "EEG/MEG recordings using german audio book",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "19.95 GB (31 files)"
   ],
@@ -76,31 +98,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted derivative MEG dataset recorded (with simultaneous EEG in the original release) while 29 participants listened to a German audiobook. The recordings were preprocessed with ICA-based artifact removal and converted from the original Zenodo release without altering the signal values. The dataset supports research on language processing, prediction, and syntax and semantics in the brain.",
-  "methods_description": "Simultaneous MEG (Elekta) and EEG were recorded during audiobook listening, with a sampling frequency of 200 Hz. Artifacts were removed with MNE-Python ICA, and the recordings were converted to BIDS without changing the signal values.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "audiobook"
-    },
-    {
-      "term": "naturalistic language listening"
-    },
-    {
-      "term": "speech comprehension"
-    },
-    {
-      "term": "independent component analysis"
-    }
-  ],
-  "source_hash": "ddfd2374aeac5077bcfde4dece489a63d98071087f116a724c0779d50a389909"
+  "source_hash": "079eab3225413eca927d95929b1d19c2c8345bd9147a84349ce7027a87bf81c1"
 }
