@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/MEG recordings using german audio book",
-  "description": "A BIDS derivative MEG dataset of 29 participants listening to a German audio book. The recordings were converted from a Zenodo source deposit and cleaned of artifacts with ICA in MNE-Python. Each recording contains 248 MEG channels sampled at 200 Hz, and the EEG and stimulus-only channels were omitted.",
-  "methods_description": "Participants listened to a German audio book in a single run (task-audiobook) while MEG was recorded with an Elekta system. Source files already ICA-preprocessed (*_fixed_ICA_prep_raw.fif, 200 Hz) were converted to BIDS with MNE-Python, keeping only the MEG channels.",
+  "description": "A BIDS derivative MEG dataset of 29 participants listening to a German audiobook. It contains ICA-preprocessed MEG recordings (248 channels, 200 Hz, about 30 hours in total) converted from a Zenodo source deposit of simultaneous EEG/MEG recordings. The data support research on language processing, prediction, and syntax in the brain.",
+  "methods_description": "Participants listened to a German audiobook in a single run while MEG was recorded on an Elekta system. Source files were ICA-preprocessed with MNE-Python for artifact removal and kept at 200 Hz. They were converted to BIDS as MEG-only recordings, with EEG and stimulus-only channels omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,13 +35,16 @@
       "term": "MEG"
     },
     {
-      "term": "audiobook listening"
+      "term": "EEG"
+    },
+    {
+      "term": "audiobook"
     },
     {
       "term": "speech perception"
     },
     {
-      "term": "naturalistic stimuli"
+      "term": "natural language processing"
     },
     {
       "term": "independent component analysis"
@@ -75,7 +78,7 @@
     "meg"
   ],
   "sizes": [
-    "19.95 GB (31 files)"
+    "39.91 GB (60 files)"
   ],
   "formats": [
     ".fif",
@@ -85,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cf89d67621ec4f21973aa92ee1d6e9393dee4777f5df28ec5e8b0b27e38357b5"
+  "source_hash": "f2ddfb5b7edfb15e4985803e3eb0993c5d9f7347b68f0a7b99f1ddbe1a9cc480"
 }
