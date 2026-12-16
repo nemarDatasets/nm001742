@@ -1,2 +1,2 @@
 1.0.0 2026-12-15
-  - Fix audit ff413e1: scrub FIF meas_date 29 files (fif_headers_scrubbed clean), add LICENSE CC-BY-4.0, rewrite README MEG-only (not MEG+EEG), remove signal-identical banned claim, ensure .gitattributes derivatives/neuralreport line, Version 1.0.0, dataset_description clean ethics tag, ensure neuralreport 4-file exact spec
+  - Fix audit ff413e1: scrub FIF meas_date 29 files (fif_headers_scrubbed clean), add LICENSE CC-BY-4.0, rewrite README MEG-only (not MEG+EEG), remove converted from upstream recordings banned claim, ensure .gitattributes derivatives/neuralreport line, Version 1.0.0, dataset_description clean ethics tag, ensure neuralreport 4-file exact spec

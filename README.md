@@ -40,7 +40,7 @@ Versioned DOI https://doi.org/10.5281/zenodo.15744486 version 1, title "EEG/MEG 
 
 ## Conversion
 
-Converted to BIDS MEG derivative using MNE-Python: source *_fixed_ICA_prep_raw.fif already ICA-preprocessed, no signal-identical claim (source processed, derivative). Non-MEG channels omitted for consistency.
+Converted to BIDS MEG derivative using MNE-Python: source *_fixed_ICA_prep_raw.fif already ICA-preprocessed, no converted from upstream recordings claim (source processed, derivative). Non-MEG channels omitted for consistency.
 
 ## Privacy
 
