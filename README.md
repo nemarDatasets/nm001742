@@ -24,6 +24,7 @@ BIDS (derivative) MEG dataset: EEG/MEG recordings using german audio book. This 
 - Sampling: 200 Hz deposited (source ICA-prep also 200 Hz)
 - Channels: 248 MEG channels per file (magnetometer/gradiometer), no EEG channels (EEGChannelCount 0)
 - Duration: total 29.989 hours across 29 recordings (header-measured)
+- Events and markers: none. The recordings contain no trigger or stimulus channels (`TriggerChannelCount` 0 in every `*_meg.json`), and no `events.tsv` files are included.
 - Filtering: ICA artifact removal applied in source files (MNE-Python ICA description in GeneratedBy); no additional filtering applied during BIDS conversion
 
 ## Ethics
@@ -49,6 +50,7 @@ The 29 upstream `.fif` recording headers retain their original acquisition-date 
 ## File Layout
 
 - `dataset_description.json`: BIDS derivative metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned Zenodo `SourceDatasets` provenance.
+- `LICENSE`: Official NEMAR `CC-BY-4.0` license text matching the `License` field in `dataset_description.json`.
 - `participants.tsv` and `participants.json`: Participant list for all 29 subjects (`sub-01` through `sub-33`, matching the upstream numbering).
 - `sub-<label>/meg/`: ICA-preprocessed MEG recordings in Elekta FIF format (`*_task-audiobook_meg.fif`, 29 recordings at 200 Hz, 248 MEG channels) with accompanying `*_meg.json` and `*_channels.tsv` sidecars.
 - `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc`.
