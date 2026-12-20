@@ -1,6 +1,7 @@
 1.0.2	2026-12-20
   - Restored the official NEMAR CC-BY-4.0 LICENSE file, matching the License field in dataset_description.json.
   - Listed LICENSE in the README File Layout section, and stated the event/marker status, the 29 MEG recordings, the 248 channels and the 200 Hz sampling rate in the README.
+  - Added `sub-*_scans.tsv` and `*_coordsystem.json` to the README File Layout section.
 
 1.0.1	2026-12-20
   - Corrected Privacy section in README and CHANGES to accurately reflect that the 29 upstream FIF recording headers retain their original acquisition-date timestamps.

@@ -52,6 +52,8 @@ The 29 upstream `.fif` recording headers retain their original acquisition-date 
 - `dataset_description.json`: BIDS derivative metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned Zenodo `SourceDatasets` provenance.
 - `LICENSE`: Official NEMAR `CC-BY-4.0` license text matching the `License` field in `dataset_description.json`.
 - `participants.tsv` and `participants.json`: Participant list for all 29 subjects (`sub-01` through `sub-33`, matching the upstream numbering).
+- `sub-<label>/sub-<label>_scans.tsv`: Recording scan inventory for each subject, listing the MEG file with `acq_time` set to `n/a`.
 - `sub-<label>/meg/`: ICA-preprocessed MEG recordings in Elekta FIF format (`*_task-audiobook_meg.fif`, 29 recordings at 200 Hz, 248 MEG channels) with accompanying `*_meg.json` and `*_channels.tsv` sidecars.
+- `sub-<label>/meg/sub-<label>_coordsystem.json`: MEG coordinate system description (Elekta Neuromag RAS frame, units, and head coil positions).
 - `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc`.
 - `CHANGES`: Revision history.
