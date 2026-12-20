@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/MEG recordings using german audio book",
-  "description": "A BIDS derivative MEG dataset of 29 participants listening to a German audiobook. It contains ICA-preprocessed recordings (248 MEG channels, 200 Hz, about 30 hours in total) converted from a Zenodo source deposit that also held raw MEG, EEG and stimulus channels. The data support research on language processing, prediction and syntax in the brain.",
-  "methods_description": "Participants listened to a German audiobook in a single run each while MEG was recorded on an Elekta system. Source recordings were ICA-cleaned with MNE-Python and resampled to 200 Hz. The EEG and stimulus-only channels were omitted from this derivative, and the MEG data were converted to BIDS.",
+  "description": "MEG recordings from 29 participants listening to a German audiobook, provided as an ICA-preprocessed BIDS derivative of the original EEG/MEG Zenodo deposit. The recordings contain 248 MEG channels at 200 Hz, with ICA-based artifact removal applied using MNE-Python. EEG and stimulus channels from the source deposit were omitted, so the derivative is MEG-only. The dataset supports research on naturalistic language processing in the brain.",
+  "methods_description": "Participants listened to a German audiobook (single run per participant) while MEG was recorded on an Elekta system. Source recordings were ICA-preprocessed with MNE-Python and deposited at 200 Hz with 248 MEG channels, totaling about 30 hours across 29 recordings. The study was approved by the Ethics Committee of the University Hospital Erlangen.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,16 +38,16 @@
       "term": "EEG"
     },
     {
-      "term": "audiobook listening"
+      "term": "audiobook"
     },
     {
-      "term": "natural speech"
+      "term": "naturalistic speech listening"
     },
     {
       "term": "language processing"
     },
     {
-      "term": "Independent component analysis"
+      "term": "independent component analysis"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     {
       "identifier": "10.1038/s41598-026-41532-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001742",
@@ -88,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "626aaedab51700ce65b0992bd66dfa6068b4955f6848e4862e994493cbebbef0"
+  "source_hash": "193b285441093884767cf6abc1004a748c808a1774415dc6a66f3136a96ef710"
 }
