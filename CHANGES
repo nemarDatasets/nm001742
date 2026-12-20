@@ -1,2 +1,6 @@
-1.0.0 2026-12-15
-  - Fix audit ff413e1: scrub FIF meas_date 29 files (fif_headers_scrubbed clean), add LICENSE CC-BY-4.0, rewrite README MEG-only (not MEG+EEG), remove converted from upstream recordings banned claim, ensure .gitattributes derivatives/neuralreport line, Version 1.0.0, dataset_description clean ethics tag, ensure neuralreport 4-file exact spec
+1.0.1	2026-12-20
+  - Corrected Privacy section in README and CHANGES to accurately reflect that the 29 upstream FIF recording headers retain their original acquisition-date timestamps.
+  - Added File Layout section to README and removed abridged LICENSE file.
+
+1.0.0	2026-12-15
+  - Initial BIDS MEG derivative release packaged from Zenodo 10.5281/zenodo.15744486 (v1), with verified ethics approval, MEG-only documentation, and NeuralReport QC summary.

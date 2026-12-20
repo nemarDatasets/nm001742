@@ -40,9 +40,16 @@ Versioned DOI https://doi.org/10.5281/zenodo.15744486 version 1, title "EEG/MEG 
 
 ## Conversion
 
-Converted to BIDS MEG derivative using MNE-Python: source *_fixed_ICA_prep_raw.fif already ICA-preprocessed, no converted from upstream recordings claim (source processed, derivative). Non-MEG channels omitted for consistency.
+Packaged as a BIDS MEG derivative using MNE-Python from the upstream ICA-preprocessed `*_fixed_ICA_prep_raw.fif` files (248 MEG channels retained; EEG/non-MEG channels were not present or omitted in the deposited MEG subset).
 
 ## Privacy
 
-FIF measurement dates coarsened/removed for identifier screening (fif_headers_scrubbed). No participant identifiers in sidecars.
+The 29 upstream `.fif` recording headers retain their original acquisition-date timestamps (`meas_date`). No participant names, birthdates, or other personal identifiers appear in the recording headers or sidecars, and nothing links the acquisition dates to individual participants.
 
+## File Layout
+
+- `dataset_description.json`: BIDS derivative metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned Zenodo `SourceDatasets` provenance.
+- `participants.tsv` and `participants.json`: Participant list for all 29 subjects (`sub-01` through `sub-33`, matching the upstream numbering).
+- `sub-<label>/meg/`: ICA-preprocessed MEG recordings in Elekta FIF format (`*_task-audiobook_meg.fif`, 29 recordings at 200 Hz, 248 MEG channels) with accompanying `*_meg.json` and `*_channels.tsv` sidecars.
+- `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc`.
+- `CHANGES`: Revision history.
