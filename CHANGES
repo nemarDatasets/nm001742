@@ -1,3 +1,6 @@
+1.0.4	2026-12-25
+	- Committed hydrated derivatives/neuralreport/report.html as a regular Git file.
+
 1.0.3	2026-12-21
   - Removed the phantom quarantine-note references from the README and stated the omitted upstream files directly.
   - Corrected the README channel type to 248 MEGMAG (magnetometer) channels per recording, with 0 gradiometer and 0 EEG channels.
