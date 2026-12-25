@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/MEG recordings using german audio book",
-  "description": "This dataset provides MEG recordings from 29 participants listening to a German audio book. It is a BIDS derivative of a Zenodo release, containing ICA-preprocessed (artifact-removed) 248-channel magnetometer MEG data sampled at 200 Hz, about 30 hours in total. The data support research on language processing, prediction, and syntax and semantics in the brain.",
-  "methods_description": "MEG was recorded on an Elekta system while participants listened to a German audio book (single run per participant). Source recordings were ICA-cleaned with MNE-Python and converted to BIDS, keeping only the 248 MEG magnetometer channels at 200 Hz. EEG and stimulus-only channels were not included.",
+  "description": "A magnetoencephalography (MEG) dataset of 29 participants listening to a German audio book, provided as an ICA-preprocessed BIDS derivative. Each recording contains 248 magnetometer channels sampled at 200 Hz, totaling roughly 30 hours of data. It was derived from the original Zenodo release, which also included raw MEG, EEG, and stimulus channels, and supports research on language processing and prediction in the brain.",
+  "methods_description": "Participants listened to a German audio book while MEG (Elekta, 248 magnetometers) was recorded; the upstream release also included EEG, which is not part of this derivative. Independent Component Analysis in MNE-Python was applied for artifact removal, and the MEG-only ICA-preprocessed recordings are stored at 200 Hz without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,21 +32,21 @@
   },
   "keywords": [
     {
-      "term": "MEG"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "audio book"
+      "term": "MEG"
     },
     {
-      "term": "speech listening"
+      "term": "audio book listening"
     },
     {
-      "term": "natural language processing"
+      "term": "natural speech"
+    },
+    {
+      "term": "language processing"
     },
     {
       "term": "independent component analysis"
@@ -61,7 +61,7 @@
     {
       "identifier": "10.1038/s41598-026-41532-0",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001742",
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "78f3f851eba312f2a880353f1aef0d0b731837464f3e52937d94f898fbe73690"
+  "source_hash": "a44094aac77fd8ecb59880fde89b858751f06008f0a7488c46051a0819f24f29"
 }
