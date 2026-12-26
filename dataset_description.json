@@ -1,16 +1,21 @@
 {
-  "Name": "EEG/MEG recordings using german audio book",
+  "Name": "MEG recordings during German audiobook listening",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "Authors": [
     "Schilling, Achim",
     "Krauss, Patrick",
-    "K\u00f6lbl, Nikola"
+    "Kölbl, Nikola"
   ],
   "GeneratedBy": [
     {
-      "Name": "MNE-Python ICA",
-      "Description": "Independent Component Analysis (ICA) artifact removal applied to raw MEG+EEG recordings. Files named *_fixed_ICA_prep_raw.fif."
+      "Name": "MNE-Python",
+      "Version": "1.8.0",
+      "Description": "The source authors interpolated faulty sensors, filtered at 1–20 Hz, downsampled to 200 Hz and removed artifacts with ICA."
+    },
+    {
+      "Name": "BIDS conversion",
+      "Description": "Packaged the processed MEG files and removed acquisition times and machine identifiers from FIF headers."
     }
   ],
   "License": "CC-BY-4.0",
@@ -29,6 +34,6 @@
     "https://doi.org/10.1038/s41598-026-41532-0",
     "https://zenodo.org/records/15744486"
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

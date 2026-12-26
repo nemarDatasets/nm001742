@@ -1,19 +1,23 @@
+1.0.5	2026-12-26
+	- Restored the complete MEG series from the source release and removed acquisition timestamps and machine identifiers from FIF headers.
+	- Identified the MEG-only scope in the title, corrected the device and processing details, and updated recording durations and NeuralReport.
+
 1.0.4	2026-12-25
 	- Committed hydrated derivatives/neuralreport/report.html as a regular Git file.
 
 1.0.3	2026-12-21
-  - Removed the phantom quarantine-note references from the README and stated the omitted upstream files directly.
-  - Corrected the README channel type to 248 MEGMAG (magnetometer) channels per recording, with 0 gradiometer and 0 EEG channels.
-  - Removed the internal CLI name from the README File Layout and added the root dotfiles, CI workflows and .nemar/metadata.json.
+	- Removed the phantom quarantine-note references from the README and stated the omitted upstream files directly.
+	- Corrected the README channel type to 248 MEGMAG (magnetometer) channels per recording, with 0 gradiometer and 0 EEG channels.
+	- Removed the internal CLI name from the README File Layout and added the root dotfiles, CI workflows and .nemar/metadata.json.
 
 1.0.2	2026-12-20
-  - Restored the official NEMAR CC-BY-4.0 LICENSE file, matching the License field in dataset_description.json.
-  - Listed LICENSE in the README File Layout section, and stated the event/marker status, the 29 MEG recordings, the 248 channels and the 200 Hz sampling rate in the README.
-  - Added `sub-*_scans.tsv` and `*_coordsystem.json` to the README File Layout section.
+	- Restored the official NEMAR CC-BY-4.0 LICENSE file, matching the License field in dataset_description.json.
+	- Listed LICENSE in the README File Layout section, and stated the event/marker status, the 29 MEG recordings, the 248 channels and the 200 Hz sampling rate in the README.
+	- Added `sub-*_scans.tsv` and `*_coordsystem.json` to the README File Layout section.
 
 1.0.1	2026-12-20
-  - Corrected Privacy section in README and CHANGES to accurately reflect that the 29 upstream FIF recording headers retain their original acquisition-date timestamps.
-  - Added File Layout section to README.
+	- Corrected Privacy section in README and CHANGES to accurately reflect that the 29 upstream FIF recording headers retain their original acquisition-date timestamps.
+	- Added File Layout section to README.
 
 1.0.0	2026-12-15
-  - Initial BIDS MEG derivative release packaged from Zenodo 10.5281/zenodo.15744486 (v1), with verified ethics approval, MEG-only documentation, and NeuralReport QC summary.
+	- Initial BIDS MEG derivative release packaged from Zenodo 10.5281/zenodo.15744486 (v1), with verified ethics approval, MEG-only documentation, and NeuralReport QC summary.

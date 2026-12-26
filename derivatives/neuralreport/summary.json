@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-15T05:52:06+00:00",
+  "generated_at": "2026-12-26T12:04:23+00:00",
   "dataset_id": "bids",
-  "dataset_title": "EEG/MEG recordings using german audio book",
+  "dataset_title": "MEG recordings during German audiobook listening",
   "modality": "meg",
   "wrapper_class": "NemarBidsMeg",
   "tier": "light",
@@ -11,7 +11,7 @@
   "n_subjects": 29,
   "n_recordings": 29,
   "n_recordings_discovered": 29,
-  "recording_hours": 29.989007,
+  "recording_hours": 30.868364,
   "sampling_frequencies_hz": [
     200.0
   ],
@@ -205,14 +205,14 @@
       "study": "NemarBidsMeg",
       "task": "Other",
       "device": "MEG",
-      "report": "nemarbidsmeg/nemarbidsmeg_light_20261215T055005Z_validation.html",
+      "report": "nemarbidsmeg/nemarbidsmeg_light_20261226T120409Z_validation.html",
       "snapshot_key": "nemarbidsmeg_light",
       "figures": {},
       "primary": null,
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "3 participants, batch, fast iteration",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
@@ -223,38 +223,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "942c7809d27f8a94",
+      "cache_root": "9484c6468eed35d7",
       "complete": true
     },
-    "generated_at": "2026-12-15T05:50:05+00:00",
-    "invocation_id": "1e1ae686ac5e427b85afba4b2f6434e2",
+    "generated_at": "2026-12-26T12:04:09+00:00",
+    "invocation_id": "a14391384c384e34b9fa95b17352cfee",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002932250499725342,
-        "overview": 0.049491629004478455,
-        "data_volume": 0.0019012987613677979,
-        "study_overview": 8.619129210710526,
-        "sensor3d": 0.00014324486255645752,
-        "events": 0.00532609224319458,
-        "evoked": 3.6209821701049805e-06,
-        "decoding": 2.115964889526367e-06,
-        "drop_grid": 2.5033950805664062e-06,
-        "encoding": 2.2798776626586914e-06,
-        "connectivity": 1.3113021850585938e-06,
-        "config": 0.179489865899086,
-        "runtime": 0.00013059377670288086
+        "verdict": 0.00039173662662506104,
+        "overview": 0.001372799277305603,
+        "data_volume": 0.003071606159210205,
+        "study_overview": 0.7954225093126297,
+        "sensor3d": 0.000421375036239624,
+        "events": 0.017202913761138916,
+        "evoked": 1.163780689239502e-05,
+        "decoding": 5.602836608886719e-06,
+        "drop_grid": 8.165836334228516e-06,
+        "encoding": 6.288290023803711e-06,
+        "connectivity": 8.195638656616211e-06,
+        "config": 0.019876956939697266,
+        "runtime": 0.0004105120897293091
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-15T05:50:05+00:00",
+      "recorded_at": "2026-12-26T12:04:09+00:00",
       "context": {
         "study": "NemarBidsMeg",
         "task": null,
@@ -262,19 +260,19 @@
         "cluster": "auto",
         "analysis": "3b66b05e4fbd4174256577c8f4b838f905542d1c8a713d53bd0ba834497fdef3"
       },
-      "total_s": 22.978614941239357,
-      "accounted_s": 13.992660507559776,
-      "overhead_s": 8.98595443367958,
+      "total_s": 1.926855131983757,
+      "accounted_s": 1.5594916343688965,
+      "overhead_s": 0.36736349761486053,
       "phases": {
-        "events loading (Study.run)": 4.527349382638931,
-        "events url map": 0.08919744193553925,
-        "figures build": 0.002891749143600464,
-        "verdict": 0.00030462443828582764,
-        "report + figures": 9.37291730940342
+        "events loading (Study.run)": 0.5514810979366302,
+        "events url map": 0.044039323925971985,
+        "figures build": 0.005559936165809631,
+        "verdict": 0.0007246136665344238,
+        "report + figures": 0.9576866626739502
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsmeg/nemarbidsmeg_light_20261215T055005Z_validation.single.html"
+    "single_file_report": "nemarbidsmeg/nemarbidsmeg_light_20261226T120409Z_validation.single.html"
   },
   "failures": []
 }

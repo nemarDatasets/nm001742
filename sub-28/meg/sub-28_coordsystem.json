@@ -1,43 +1,45 @@
 {
-    "MEGCoordinateSystem": "ElektaNeuromag",
-    "MEGCoordinateUnits": "m",
-    "MEGCoordinateSystemDescription": "RAS orientation and the origin between the ears",
-    "HeadCoilCoordinates": {
-        "NAS": [
-            4.228388472693467e-18,
-            0.10379616171121597,
-            -1.3240768367662246e-33
-        ],
-        "LPA": [
-            -0.07480613142251968,
-            -3.0522069180193633e-18,
-            3.7314892672502695e-34
-        ],
-        "RPA": [
-            0.07608578354120255,
-            3.010073025952903e-18,
-            4.020378758908355e-33
-        ]
-    },
-    "HeadCoilCoordinateSystem": "ElektaNeuromag",
-    "HeadCoilCoordinateUnits": "m",
-    "AnatomicalLandmarkCoordinates": {
-        "NAS": [
-            4.228388472693467e-18,
-            0.10379616171121597,
-            -1.3240768367662246e-33
-        ],
-        "LPA": [
-            -0.07480613142251968,
-            -3.0522069180193633e-18,
-            3.7314892672502695e-34
-        ],
-        "RPA": [
-            0.07608578354120255,
-            3.010073025952903e-18,
-            4.020378758908355e-33
-        ]
-    },
-    "AnatomicalLandmarkCoordinateSystem": "ElektaNeuromag",
-    "AnatomicalLandmarkCoordinateUnits": "m"
+  "MEGCoordinateSystem": "ElektaNeuromag",
+  "MEGCoordinateUnits": "m",
+  "MEGCoordinateSystemDescription": "FIF head coordinates in metres, with the origin between the ears and axes pointing right, anterior and superior. The coordinate convention describes the stored frame, independent of the acquisition system.",
+  "HeadCoilCoordinates": {
+    "NAS": [
+      4.228388472693467e-18,
+      0.10379616171121597,
+      -1.3240768367662246e-33
+    ],
+    "LPA": [
+      -0.07480613142251968,
+      -3.0522069180193633e-18,
+      3.7314892672502695e-34
+    ],
+    "RPA": [
+      0.07608578354120255,
+      3.010073025952903e-18,
+      4.020378758908355e-33
+    ]
+  },
+  "HeadCoilCoordinateSystem": "ElektaNeuromag",
+  "HeadCoilCoordinateUnits": "m",
+  "AnatomicalLandmarkCoordinates": {
+    "NAS": [
+      4.228388472693467e-18,
+      0.10379616171121597,
+      -1.3240768367662246e-33
+    ],
+    "LPA": [
+      -0.07480613142251968,
+      -3.0522069180193633e-18,
+      3.7314892672502695e-34
+    ],
+    "RPA": [
+      0.07608578354120255,
+      3.010073025952903e-18,
+      4.020378758908355e-33
+    ]
+  },
+  "AnatomicalLandmarkCoordinateSystem": "ElektaNeuromag",
+  "AnatomicalLandmarkCoordinateUnits": "m",
+  "HeadCoilCoordinateSystemDescription": "FIF head coordinates in metres, with the origin between the ears and axes pointing right, anterior and superior. The coordinate convention describes the stored frame, independent of the acquisition system.",
+  "AnatomicalLandmarkCoordinateSystemDescription": "FIF head coordinates in metres, with the origin between the ears and axes pointing right, anterior and superior. The coordinate convention describes the stored frame, independent of the acquisition system."
 }

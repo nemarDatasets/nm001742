@@ -1,64 +1,43 @@
-# EEG/MEG recordings using german audio book
+# MEG recordings during German audiobook listening
 
-## What this dataset is
+This BIDS derivative contains 29 continuous, preprocessed MEG recordings from 29 participants. Each file contains 248 magnetometers sampled at 200 Hz. Together they cover 30.8684 hours, including pauses in the listening task.
 
-BIDS (derivative) MEG dataset: EEG/MEG recordings using german audio book. This deposit contains 29 participant(s); 29 MEG recording(s); task(s): audiobook. Source record: https://doi.org/10.5281/zenodo.15744486 (version 1, CC-BY-4.0, Zenodo).
+## Source
 
-## Scope and content
+Achim Schilling, Patrick Krauss and Nikola Kölbl, “EEG/MEG recordings using german audio book”, Zenodo, version 1. The dataset DOI is https://doi.org/10.5281/zenodo.15744486 and the release is available at https://zenodo.org/records/15744486.
 
-- Source: Zenodo record 15744486 version 1, 29 participants with MEG recordings (task audiobook listening to German audio book). The source contains raw MEG and EEG plus stimulus channels and *_fixed_ICA_prep_raw.fif (ICA-preprocessed). 
-- Converted: 29 MEG recordings (one per participant, task audiobook) from the ICA-preprocessed *_fixed_ICA_prep_raw.fif files. Each recording is MEG-only (248 `MEGMAG` magnetometer channels, 0 gradiometer channels, Elekta, 200 Hz) after ICA artifact removal. EEG channels were not included to keep dataset MEG-consistent; this reconciles EEGChannelCount=0 and no eeg/ directories (MEG-only derivative). Stimulus-channel-only recordings (*_stimuli_channel_raw.fif) and EEG-only recordings (*_EEGdata_raw.fif) from the upstream release were not converted.
-- Omitted from upstream Zenodo 15744486: the stimulus-channel-only `*_stimuli_channel_raw.fif` files and the EEG-only `*_EEGdata_raw.fif` files. Only the 29 ICA-preprocessed `*_fixed_ICA_prep_raw.fif` MEG recordings are included. No signal data altered beyond ICA preprocessing already present in source *_fixed_ICA_prep_raw.fif files; sampling rates: acquisition Elekta typical >1000 Hz, source processed 200 Hz, deposited 200 Hz (no additional resampling).
+The associated study is Kölbl et al., “Prediction, syntax and semantic grounding in the brain and large language models”, https://doi.org/10.1038/s41598-026-41532-0. Its Methods section describes the participants, apparatus, task and preprocessing.
 
-## Participants
+## Scope and task
 
-- Upstream states 29 participants. This BIDS tree contains 29 participants (sub-01,02,03,04,05,06,08,09,10,11,12,15,16,17,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33) matching source. Each sub- label corresponds to one real person.
+The Zenodo release contains 87 FIF files. This conversion includes all 29 processed MEG files (`*_fixed_ICA_prep_raw.fif`). It omits the 29 separate EEG files (`*_EEGdata_raw.fif`) and 29 separate stimulus files (`*_stimuli_channel_raw.fif`) to provide the MEG series alone. There are no EEG channels, gradiometers, trigger channels or event tables in this derivative.
 
-## Task and labels
+The source reports four unusable acquisitions due to setup problems. The remaining 29 participants each have one recording and one row in `participants.tsv`. The gaps in the labels reflect those exclusions. The label `task-audiobook` denotes listening to continuous German speech from the audiobook *Vakuum* by Phillip P. Peterson, presented in segments.
 
-- task-audiobook: listening to German audio book, as described in Schilling et al. source. Single run per participant. Session labels absent.
+## Acquisition and preprocessing
 
-## Recording details
+The study used a 4D Neuroimaging Magnes 3600WH MEG system. The authors describe interpolation of faulty sensors, 1–20 Hz bandpass filtering, downsampling to 200 Hz and ICA artifact removal with MNE-Python. They removed the two highest-variance components and components correlated with EOG or ECG. The paper reports the downsampled rate without giving the original MEG acquisition rate.
 
-- Device: Elekta (sidecar deviceSerialNumber and other hardware fields as per source)
-- Sampling: 200 Hz deposited (source ICA-prep also 200 Hz)
-- Channels: 248 `MEGMAG` (magnetometer) channels per recording; 0 gradiometer channels, 0 EEG channels (`EEGChannelCount` 0)
-- Duration: total 29.989 hours across 29 recordings (header-measured)
-- Events and markers: none. The recordings contain no trigger or stimulus channels (`TriggerChannelCount` 0 in every `*_meg.json`), and no `events.tsv` files are included.
-- Filtering: ICA artifact removal applied in source files (MNE-Python ICA description in GeneratedBy); no additional filtering applied during BIDS conversion
-
-## Ethics
-
-"The study protocol was approved by the Ethics Committee of the University Hospital Erlangen (No: 22-361-2, PK)." Source: paper associated with Zenodo 15744486.
-
-## License
-
-CC-BY-4.0 as per source record https://doi.org/10.5281/zenodo.15744486.
-
-## Source citation
-
-Versioned DOI https://doi.org/10.5281/zenodo.15744486 version 1, title "EEG/MEG recordings using german audio book", authors Schilling, Achim; Krauss, Patrick; Kölbl, Nikola. Reference publication https://doi.org/10.1038/s41598-026-41532-0.
-
-## Conversion
-
-Packaged as a BIDS MEG derivative using MNE-Python from the upstream ICA-preprocessed `*_fixed_ICA_prep_raw.fif` files (248 MEG channels retained; EEG/non-MEG channels were not present or omitted in the deposited MEG subset).
+This conversion preserves the 200 Hz samples from the processed release. The FIF headers use the Neuromag head coordinate convention. The coordinate frame describes the stored geometry and does not identify the device manufacturer.
 
 ## Privacy
 
-The 29 upstream `.fif` recording headers retain their original acquisition-date timestamps (`meas_date`). No participant names, birthdates, or other personal identifiers appear in the recording headers or sidecars, and nothing links the acquisition dates to individual participants.
+The source numbers participants in measurement order. The labels preserve that order. The conversion removed the measurement date tag and cleared timestamps and machine identifiers in the FIF file and measurement IDs. Acquisition times in the scan tables are `n/a`.
 
-## File Layout
+## Ethics
 
-- `dataset_description.json`: BIDS derivative metadata, authorship, `CC-BY-4.0` license, ethics approval, and pinned Zenodo `SourceDatasets` provenance.
-- `LICENSE`: Official NEMAR `CC-BY-4.0` license text matching the `License` field in `dataset_description.json`.
-- `participants.tsv` and `participants.json`: Participant list for all 29 subjects (`sub-01` through `sub-33`, matching the upstream numbering).
-- `sub-<label>/sub-<label>_scans.tsv`: Recording scan inventory for each subject, listing the MEG file with `acq_time` set to `n/a`.
-- `sub-<label>/meg/`: ICA-preprocessed MEG recordings in Elekta FIF format (`*_task-audiobook_meg.fif`, 29 recordings at 200 Hz, 248 MEG channels) with accompanying `*_meg.json` and `*_channels.tsv` sidecars.
-- `sub-<label>/meg/sub-<label>_coordsystem.json`: MEG coordinate system description (Elekta Neuromag RAS frame, units, and head coil positions).
-- `derivatives/neuralreport/`: Automated signal quality summary generated by NeuralReport (`README.md`, `summary.json`, `dataset_description.json`, `report.html`).
-- `.bidsignore`: BIDS validator ignore list for non-BIDS folders.
-- `.gitattributes`: Git annex rules; `*.fif` recordings are stored as large files.
-- `.gitignore`: Ignores `.nemar/`.
-- `.github/workflows/`: CI workflows `bids-validation.yml`, `version-check.yml` and `pr-merge.yml`.
-- `.nemar/metadata.json`: NEMAR platform metadata record.
-- `CHANGES`: Revision history.
+The study reports the following approval in its Methods section.
+
+> The study protocol was approved by the Ethics Committee of the University Hospital Erlangen (No: 22-361-2, PK).
+
+## File layout
+
+- `dataset_description.json`, `CHANGES` and `LICENSE` document provenance, revisions and terms.
+- `participants.tsv` and `participants.json` list participants and describe the columns.
+- Each `sub-*/` folder contains a `*_scans.tsv` inventory. Its `meg/` folder contains the `*_meg.fif` recording, `*_meg.json` acquisition and processing metadata, `*_channels.tsv` sensor list and `*_coordsystem.json` coordinate information.
+- `derivatives/neuralreport/` contains the quality report in `report.html`, with `summary.json`, `README.md` and `dataset_description.json`.
+- `.bidsignore`, `.gitattributes`, `.gitignore`, `.github/workflows/` and `.nemar/metadata.json` support validation, storage and repository management.
+
+## License
+
+The data are distributed under Creative Commons Attribution 4.0 International (CC-BY-4.0). See `LICENSE` and cite the Zenodo release above.
