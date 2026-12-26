@@ -1,6 +1,6 @@
 1.0.5	2026-12-26
 	- Restored the complete MEG series from the source release and removed acquisition timestamps and machine identifiers from FIF headers.
-	- Identified the MEG-only scope in the title, corrected the device and processing details, and updated recording durations and NeuralReport.
+	- Matched dataset Name and README H1 to the exact upstream title 'EEG/MEG recordings using german audio book', and noted in the README opening paragraph that this deposit contains the MEG subset only.
 
 1.0.4	2026-12-25
 	- Committed hydrated derivatives/neuralreport/report.html as a regular Git file.
