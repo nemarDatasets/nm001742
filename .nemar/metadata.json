@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/MEG recordings using german audio book",
-  "description": "Preprocessed magnetoencephalography (MEG) recordings from 29 participants listening to continuous German speech from an audiobook. Data were recorded with a 4D Neuroimaging Magnes 3600WH system (248 magnetometers), then interpolated, filtered at 1-20 Hz, downsampled to 200 Hz and cleaned with ICA, giving about 30.9 hours in total. This BIDS derivative contains only the MEG subset of the upstream EEG/MEG release.",
-  "methods_description": "MEG was recorded with a 4D Neuroimaging Magnes 3600WH system while participants listened to segments of the German audiobook Vakuum. Preprocessing in MNE-Python interpolated faulty sensors, applied a 1-20 Hz bandpass filter, downsampled to 200 Hz and removed artifacts with ICA. The two highest-variance components and components correlated with EOG or ECG were removed.",
+  "description": "A BIDS derivative containing 29 continuous, preprocessed MEG recordings from 29 participants listening to a German audiobook (Vakuum by Phillip P. Peterson). Recordings were acquired with a 4D Neuroimaging Magnes 3600WH system (248 magnetometers), downsampled to 200 Hz, and total about 30.9 hours. It is the MEG-only subset of an upstream EEG/MEG release used to study prediction, syntax and semantics in the brain and in large language models.",
+  "methods_description": "MEG was recorded with a 4D Neuroimaging Magnes 3600WH system while participants listened to segmented continuous German speech. Preprocessing with MNE-Python interpolated faulty sensors, applied 1-20 Hz bandpass filtering, downsampled to 200 Hz, and removed artifacts with ICA (the two highest-variance components and components correlated with EOG or ECG).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,13 +40,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "speech perception"
+      "term": "naturalistic speech"
     },
     {
-      "term": "audiobook"
+      "term": "audiobook listening"
     },
     {
-      "term": "natural language listening"
+      "term": "language processing"
     },
     {
       "term": "German"
@@ -61,7 +61,7 @@
     {
       "identifier": "10.1038/s41598-026-41532-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001742",
@@ -80,7 +80,7 @@
     "meg"
   ],
   "sizes": [
-    "60.45 GB (89 files)"
+    "20.54 GB (30 files)"
   ],
   "formats": [
     ".fif",
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d721b9812d44a5b543c02978dba4ae115d26ab59d4b55339133c0edd7c417121"
+  "source_hash": "ffe4e631277ba9a2cf8de72c479ce4ab9a43953899dc5f8befe6884468718ca2"
 }
