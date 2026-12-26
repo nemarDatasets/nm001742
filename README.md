@@ -1,5 +1,7 @@
 # EEG/MEG recordings using german audio book
 
+This BIDS repository is the MEG subset and only contains the MEG recordings of the upstream study.
+
 This BIDS derivative contains 29 continuous, preprocessed MEG recordings from 29 participants. Each file contains 248 magnetometers sampled at 200 Hz. Together they cover 30.8684 hours, including pauses in the listening task.
 
 ## Source
