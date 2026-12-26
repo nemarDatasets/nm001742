@@ -1,5 +1,5 @@
 {
-  "Name": "MEG recordings during German audiobook listening",
+  "Name": "EEG/MEG recordings using german audio book",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "Authors": [
