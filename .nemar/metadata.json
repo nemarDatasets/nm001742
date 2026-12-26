@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG/MEG recordings using german audio book",
-  "description": "A magnetoencephalography (MEG) dataset of 29 participants listening to a German audio book, provided as an ICA-preprocessed BIDS derivative. Each recording contains 248 magnetometer channels sampled at 200 Hz, totaling roughly 30 hours of data. It was derived from the original Zenodo release, which also included raw MEG, EEG, and stimulus channels, and supports research on language processing and prediction in the brain.",
-  "methods_description": "Participants listened to a German audio book while MEG (Elekta, 248 magnetometers) was recorded; the upstream release also included EEG, which is not part of this derivative. Independent Component Analysis in MNE-Python was applied for artifact removal, and the MEG-only ICA-preprocessed recordings are stored at 200 Hz without further filtering or resampling.",
+  "title": "MEG recordings during German audiobook listening",
+  "description": "This BIDS derivative provides 29 continuous, preprocessed magnetoencephalography (MEG) recordings from participants listening to a German audiobook. Each recording contains 248 magnetometer channels sampled at 200 Hz, totaling about 30.9 hours. Data were interpolated, band-pass filtered at 1-20 Hz, and cleaned of artifacts with ICA, and are derived from a public Zenodo release.",
+  "methods_description": "Recorded with a 4D Neuroimaging Magnes 3600WH MEG system while participants listened to segments of the German audiobook Vakuum by Phillip P. Peterson. Preprocessing in MNE-Python included interpolation of faulty sensors, 1-20 Hz bandpass filtering, downsampling to 200 Hz, and ICA artifact removal (two highest-variance components and EOG/ECG-correlated components removed). Acquisition times and machine identifiers were removed from FIF headers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,24 +32,24 @@
   },
   "keywords": [
     {
+      "term": "MEG"
+    },
+    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "MEG"
+      "term": "audiobook listening"
     },
     {
-      "term": "audio book listening"
+      "term": "speech perception"
+    },
+    {
+      "term": "German language"
     },
     {
       "term": "natural speech"
-    },
-    {
-      "term": "language processing"
-    },
-    {
-      "term": "independent component analysis"
     }
   ],
   "related_identifiers": [
@@ -61,7 +61,7 @@
     {
       "identifier": "10.1038/s41598-026-41532-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001742",
@@ -80,7 +80,7 @@
     "meg"
   ],
   "sizes": [
-    "39.91 GB (60 files)"
+    "60.45 GB (89 files)"
   ],
   "formats": [
     ".fif",
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a44094aac77fd8ecb59880fde89b858751f06008f0a7488c46051a0819f24f29"
+  "source_hash": "02b773267d4c55a1893adaa5bde24fdc725ee79cb200303fadd6a20421389294"
 }
