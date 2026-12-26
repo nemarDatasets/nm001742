@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001742-blue)](https://doi.org/10.82901/nemar.nm001742)
+
 # EEG/MEG recordings using german audio book
 
 This BIDS repository is the MEG subset and only contains the MEG recordings of the upstream study.
