@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "MEG recordings during German audiobook listening",
-  "description": "This BIDS derivative provides 29 continuous, preprocessed magnetoencephalography (MEG) recordings from participants listening to a German audiobook. Each recording contains 248 magnetometer channels sampled at 200 Hz, totaling about 30.9 hours. Data were interpolated, band-pass filtered at 1-20 Hz, and cleaned of artifacts with ICA, and are derived from a public Zenodo release.",
-  "methods_description": "Recorded with a 4D Neuroimaging Magnes 3600WH MEG system while participants listened to segments of the German audiobook Vakuum by Phillip P. Peterson. Preprocessing in MNE-Python included interpolation of faulty sensors, 1-20 Hz bandpass filtering, downsampling to 200 Hz, and ICA artifact removal (two highest-variance components and EOG/ECG-correlated components removed). Acquisition times and machine identifiers were removed from FIF headers.",
+  "title": "EEG/MEG recordings using german audio book",
+  "description": "This BIDS derivative contains 29 continuous, preprocessed magnetoencephalography (MEG) recordings from participants listening to a German audiobook (Vakuum by Phillip P. Peterson) presented in segments. Recordings were acquired on a 4D Neuroimaging Magnes 3600WH system with 248 magnetometers and processed with sensor interpolation, 1-20 Hz filtering, downsampling to 200 Hz and ICA artifact removal. The data support research on natural speech processing, prediction, syntax and semantics in the brain.",
+  "methods_description": "MEG was recorded with a 4D Neuroimaging Magnes 3600WH system while participants listened to a German audiobook. Preprocessing with MNE-Python comprised interpolation of faulty sensors, 1-20 Hz bandpass filtering, downsampling to 200 Hz, and ICA removal of the two highest-variance components and components correlated with EOG or ECG.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,16 +40,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "audiobook listening"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "German language"
-    },
-    {
       "term": "natural speech"
+    },
+    {
+      "term": "audiobook"
+    },
+    {
+      "term": "language processing"
+    },
+    {
+      "term": "German"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "02b773267d4c55a1893adaa5bde24fdc725ee79cb200303fadd6a20421389294"
+  "source_hash": "7e4fefd2074c0efe937b9c87014631983a8fb285951795d58ab8d68712407b75"
 }
